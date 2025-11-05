@@ -1,0 +1,9 @@
+chat_id,product_id,buyer_id,farmer_id,sender_type,message,is_offer,offer_price,requested_quantity,negotiation_status,timestamp
+1,6,1,3,buyer,"hi
+",False,,,ongoing,2025-11-05 09:32:25
+2,6,1,3,buyer,Offered ₹35.00/kg,True,35.0,,price_offered,2025-11-05 09:32:47
+3,6,1,3,system,Farmer accepted ₹35.00/kg,False,35.0,,price_accepted,2025-11-05 09:32:55
+4,6,1,3,system,"Buyer confirmed purchase of 100.0 kg at ₹35.00/kg (Total: ₹3,500.00)",False,35.0,100.0,quantity_requested,2025-11-05 09:33:13
+5,6,1,3,system,Farmer approved 100.0 kg,False,35.0,100.0,quantity_approved,2025-11-05 09:33:26
+6,8,1,3,buyer,hi,False,,,ongoing,2025-11-05 09:35:15
+7,8,1,3,buyer,offer:42,False,,,ongoing,2025-11-05 09:35:30

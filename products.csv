@@ -1,0 +1,12 @@
+id,farmer_id,product_name,category,price,quantity,image_path,status,quality_score,harvest_date
+1,1,Onions,Vegetable,25.0,140,"uploads/1_51SRgBxCkVL._UF1000,1000_QL80_.jpg",Available,Excellent,2025-11-05
+2,1,Sugarcane,Other,8.0,500,uploads/2_sugarcane-plant.jpg,Available,Excellent,2025-11-05
+3,1,Tomato,Vegetable,25.0,280,uploads/3_l-intro-1649444633.jpg,Available,Excellent,2025-11-05
+4,2,Cotton,Other,45.0,500,uploads/4_cotton.jpg,Available,Good,2025-11-05
+5,2,Sugarcane,Other,6.0,300,uploads/5_sugarcane-plant.jpg,Available,Good,2025-11-05
+6,3,Banana,Fruit,38.0,0,uploads/6_banna.jpg,Sold,Excellent,2025-11-05
+7,3,Toor Dal,Pulses,100.0,450,uploads/7_dal.jpg,Available,Excellent,2025-11-05
+8,3,Bajra,Grain,45.0,650,uploads/8_BAJRA.jpg,Available,Excellent,2025-11-05
+9,3,Jowar,Grain,47.0,500,uploads/9_sorghum-jowar-millet-seed.jpg,Available,Excellent,2025-11-05
+10,3,Basmati Rice,Other,70.0,200,uploads/10_rice.jpg,Available,Good,2025-11-05
+11,3,Banana ,Fruit,40.0,700,uploads/11_banna.jpg,Available,Excellent,2025-11-05
